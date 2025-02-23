@@ -8,8 +8,10 @@ Step 4 create a folder
 ![Screenshot 2025-02-23 130753](https://github.com/user-attachments/assets/e19f1701-4e84-4030-82f0-444954e9a0f9)
 Step 5 create a text doc and enter the name,red.no,dept
 ![Screenshot 2025-02-23 135210](https://github.com/user-attachments/assets/fa4ef856-f50f-40ee-bad7-44ceac0dca5b)
-Step 6 add text file name 
-![Screenshot 2025-02-23 135412](https://github.com/user-attachments/assets/bcd3a11b-3972-46c9-babb-ee128f84a20b)
+Step 6 git init 
+Step 6 git add
+![Screenshot 2025-02-23 140511](https://github.com/user-attachments/assets/bfae1d6d-733c-4c45-81f4-2965c510b2f3)
+
 Step 7 git config --gobal user.name
 ![Screenshot 2025-02-23 135635](https://github.com/user-attachments/assets/5802c9b2-8deb-4090-86f2-7c3bf41f669f)
 Step 8 git config --gobal user.email
