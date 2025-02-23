@@ -11,5 +11,8 @@ Step 5 create a text doc and enter the name,red.no,dept
 Step 6 add text file name 
 ![Screenshot 2025-02-23 135412](https://github.com/user-attachments/assets/bcd3a11b-3972-46c9-babb-ee128f84a20b)
 Step 7 git config --gobal user.name
-
 ![Screenshot 2025-02-23 135635](https://github.com/user-attachments/assets/5802c9b2-8deb-4090-86f2-7c3bf41f669f)
+Step 8 git config --gobal user.email
+![Screenshot 2025-02-23 135804](https://github.com/user-attachments/assets/3665620e-15a9-4b34-8a7d-f0ab15194069)
+Step 9 git commit -m
+![Screenshot 2025-02-23 135958](https://github.com/user-attachments/assets/48f498bf-8787-401e-9a49-a490124dc7b2)
