@@ -1,10 +1,11 @@
 Step 1 git installation
 ![Screenshot 2025-02-23 120455](https://github.com/user-attachments/assets/206ba04d-a4c9-49eb-9f22-0374ba595a17)
 
-Step 2 github account
+Step 2 github account 
+User name Hari1234-coder
 ![Screenshot 2025-02-23 130050](https://github.com/user-attachments/assets/ebb34143-0b6f-4711-bf03-284df87c9146)
 
-Step 3 Docker run
+Step 3 Install and Docker run
 ![Screenshot 2025-02-23 130622](https://github.com/user-attachments/assets/5360154e-0ed5-41cc-9ddf-cf6eb734e23c)
 
 Step 4 create a folder
