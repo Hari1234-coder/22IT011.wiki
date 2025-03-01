@@ -30,4 +30,11 @@ Step 14 docker run -d -p 11:80 docker/getting-started
 ![Screenshot 2025-03-01 123457](https://github.com/user-attachments/assets/c50943ce-b37d-4d35-8180-5ed4d6c18199)
 Step 15 localhost 1100:80
 ![Screenshot 2025-03-01 124617](https://github.com/user-attachments/assets/8a79d129-9bf7-47cf-979d-071d03f070e9)
-
+Step 16 docker login
+![image](https://github.com/user-attachments/assets/dbaaabfc-90ba-4f1a-b0ed-9d4ab3fe8ff0)
+Step 17 docker logout
+![image](https://github.com/user-attachments/assets/e8beaa7d-0923-4904-9415-cca9642db177)
+Step 18 hello world running
+![Screenshot 2025-03-01 150600](https://github.com/user-attachments/assets/3b166773-5818-4fd0-96e4-6704bbf0319d)
+Step 19 get detials 
+![Screenshot 2025-03-01 150653](https://github.com/user-attachments/assets/f9f15981-953d-4abc-a013-dc7f2f508c6f)
